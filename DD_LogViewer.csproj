@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>DD_LogViewer</AssemblyName>
+    <RootNamespace>DD_LogViewer</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>DD Log Viewer</Product>
+    <Authors>DimiDerevo</Authors>
+    <Copyright>Copyright (c) 2026 DimiDerevo</Copyright>
+    <Description>Arma 3 RPT Log Viewer with nested mod categories, custom filters, and GitHub-style neighbor line expansion</Description>
+  </PropertyGroup>
+
+</Project>
