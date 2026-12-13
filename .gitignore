@@ -7,3 +7,8 @@ publish/
 releases/
 *.exe
 *.pdb
+
+# Build output and local tool data
+graphify-out/
+.claude/
+.vscode/
